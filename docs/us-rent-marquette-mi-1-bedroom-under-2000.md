@@ -1,0 +1,12 @@
+# 14 1-Bedroom Apartments for Rent in Marquette, MI Under $2,000
+
+> 1-Bedroom Apartments for Rent in Marquette, MI Under $2,000: 14 listings, from $874. Median $1,268/mo. Prices in USD per month. Figures from active…
+
+## Highlights
+
+1. How many 1-bedroom apartments for rent in Marquette, MI under $2,000 are there? 14 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of 1-bedroom apartments for rent in Marquette, MI under $2,000? There are 14 1-bedroom apartments for rent in Marquette, MI under $2,000 today. The median rent is $1,268 per month; 8 in 10 are between $874 and $1,905.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/marquette-mi/1-bedroom-under-2000](https://www.aptologia.com/us/rent/marquette-mi/1-bedroom-under-2000)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
